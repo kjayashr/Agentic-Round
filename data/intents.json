@@ -1,0 +1,499 @@
+{
+  "intents": [
+    {
+      "timestamp": "2025-11-20T15:14:52.886659",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:30.500003",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:30.501557",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:30.505763",
+      "query": "My customer ID is 12345. What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "12345",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:47.005792",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:47.007458",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:47.011400",
+      "query": "My customer ID is 12345. What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "12345",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:56.900846",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:56.902604",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:15:56.906543",
+      "query": "My customer ID is 12345. What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "12345",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:16:06.076768",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:16:06.077488",
+      "query": "How long does it take?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": true
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:16:06.079056",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:16:06.081855",
+      "query": "My customer ID is 12345. What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "12345",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:30:00.712599",
+      "query": "What is the return policy",
+      "intent": "Generic Questions",
+      "confidence": 1.0,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "The query is asking for information about the return policy, which falls under general FAQ questions and information requests.",
+        "guardrail_passed": true,
+        "user_id": "session_4819538944",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:37:05.623663",
+      "query": "You have billed me twice for this month",
+      "intent": "Billing Related Issues",
+      "confidence": 1.0,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query specifically mentions being billed twice, which is a concern related to charges and payments. This falls under 'Billing Related Issues' as it involves a potential error in billing or payment processing.",
+        "guardrail_passed": true,
+        "user_id": "session_4819538944",
+        "is_continuing": true
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:15.745314",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:15.746058",
+      "query": "How long does it take?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": true
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:15.747690",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:15.750970",
+      "query": "My customer ID is 12345. What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "12345",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:31.794536",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:31.795241",
+      "query": "How long does it take?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "test_user_123",
+        "is_continuing": true
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:31.797221",
+      "query": "What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "session_7f8115d0",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:43:31.802821",
+      "query": "My customer ID is 12345. What is your return policy?",
+      "intent": "Generic Questions",
+      "confidence": 0.95,
+      "agent_routed": "rag_agent",
+      "metadata": {
+        "reasoning": "This is a general question",
+        "guardrail_passed": true,
+        "user_id": "12345",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:47:22.644862",
+      "query": "why was I billed twice",
+      "intent": "Billing Related Issues",
+      "confidence": 1.0,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query is asking about being billed twice, which directly relates to charges and billing statements, fitting the 'Billing Related Issues' category.",
+        "guardrail_passed": true,
+        "user_id": "session_4536570880",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:49:06.111266",
+      "query": "Why was I billed twice",
+      "intent": "Billing Related Issues",
+      "confidence": 1.0,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query is specifically about being billed twice, which directly relates to payment and charges, thus falling under 'Billing Related Issues'.",
+        "guardrail_passed": true,
+        "user_id": "session_4723872768",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T15:59:40.027623",
+      "query": "I was billed twice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.95,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query is about being billed twice, which directly relates to payment and charges, thus falling under billing related issues.",
+        "guardrail_passed": true,
+        "user_id": "session_4652372992",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:00:38.028202",
+      "query": "I need the refund",
+      "intent": "Refund or Order Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "refund_order_agent",
+      "metadata": {
+        "reasoning": "The query 'I need the refund' directly relates to a request for a refund, which falls under 'Refund or Order Related Issues'. The previous context about billing does not change the current query's focus on a refund.",
+        "guardrail_passed": true,
+        "user_id": "session_4652372992",
+        "is_continuing": true
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:02:08.253924",
+      "query": "Need help with billing issues",
+      "intent": "Billing Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query explicitly mentions 'billing issues', which directly relates to questions about payments, invoices, billing statements, etc., fitting the 'Billing Related Issues' category.",
+        "guardrail_passed": true,
+        "user_id": "session_4544107520",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:04:08.465205",
+      "query": "Billed twice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.95,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query 'Billed twice' directly refers to an issue with billing, specifically being charged more than once, which falls under the category of 'Billing Related Issues'.",
+        "guardrail_passed": true,
+        "user_id": "session_4544107520",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:10:55.169140",
+      "query": "Billed wtice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query 'Billed wtice' is interpreted as 'Billed twice', which indicates a concern about being charged twice. This falls under questions about payments and charges, which are related to billing issues.",
+        "guardrail_passed": true,
+        "user_id": "session_4544107520",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:18:32.478473",
+      "query": "Billed twice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query 'Billed twice' directly pertains to a billing issue, specifically a concern about being charged or invoiced twice, which falls under 'Billing Related Issues'.",
+        "guardrail_passed": true,
+        "user_id": "session_4544107520",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:23:12.512682",
+      "query": "Billed twice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query 'Billed twice' directly pertains to a billing issue, specifically a concern about being charged twice, which falls under questions about payments and charges.",
+        "guardrail_passed": true,
+        "user_id": "session_4544107520",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:24:14.986783",
+      "query": "Billed wtice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query 'Billed wtice' is a misspelling of 'Billed twice', which indicates an issue with being charged twice. This falls under questions about payments and charges, making it a Billing Related Issue.",
+        "guardrail_passed": true,
+        "user_id": "session_4433974272",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:28:35.077229",
+      "query": "I have billing issue",
+      "intent": "Billing Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query explicitly mentions a 'billing issue', which directly relates to payments, invoices, or charges, fitting the 'Billing Related Issues' category.",
+        "guardrail_passed": true,
+        "user_id": "session_4433974272",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:29:16.669552",
+      "query": "I need refund",
+      "intent": "Refund or Order Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "refund_order_agent",
+      "metadata": {
+        "reasoning": "The query explicitly mentions a need for a refund, which directly relates to order issues. Although the previous context involves billing issues, the current query is more aligned with refund requests, which are categorized under 'Refund or Order Related Issues'.",
+        "guardrail_passed": true,
+        "user_id": "session_4433974272",
+        "is_continuing": true
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:32:56.295372",
+      "query": "I was billded twice",
+      "intent": "Billing Related Issues",
+      "confidence": 0.95,
+      "agent_routed": "billing_agent",
+      "metadata": {
+        "reasoning": "The query mentions being billed twice, which directly relates to payment and charges, thus falling under 'Billing Related Issues'.",
+        "guardrail_passed": true,
+        "user_id": "1",
+        "is_continuing": false
+      }
+    },
+    {
+      "timestamp": "2025-11-20T16:33:48.105631",
+      "query": "Can you please issue refund",
+      "intent": "Refund or Order Related Issues",
+      "confidence": 0.9,
+      "agent_routed": "refund_order_agent",
+      "metadata": {
+        "reasoning": "The query explicitly asks for a refund, which falls under 'Refund or Order Related Issues'. The previous context about billing issues suggests a possible connection to a refund request, but the query itself is clearly about a refund.",
+        "guardrail_passed": true,
+        "user_id": "1",
+        "is_continuing": true
+      }
+    }
+  ],
+  "created_at": "2024-11-20T00:00:00"
+}
